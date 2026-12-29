@@ -4,7 +4,7 @@ A differential-drive robot that follows a black line on a white surface, using a
 
 ## Demo
 
-<!-- Drag the demo video here in GitHub's web editor -->
+https://github.com/user-attachments/assets/b727e5e9-eb7d-46e5-966b-a0b360d0b595
 
 ## Features
 
@@ -75,7 +75,7 @@ If no sensor sees the line, the robot keeps using the last error, so it continue
 - More gradual speed control based on the size of the error
 - Wireless PID tuning
 
-## Team
 
-- Shah Dhriti Bhavin
-- Trivedi Kavy Bhavesh
+
+
+
